@@ -1,1 +1,1 @@
-Hier komen alle opdrachten. 
+Hier komt de Wiki.
