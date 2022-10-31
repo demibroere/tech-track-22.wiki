@@ -1,3 +1,0 @@
-# Procesverslag
-**Auteur:** Demi Broere. 
-
