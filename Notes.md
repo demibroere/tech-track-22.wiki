@@ -1,8 +1,3 @@
-## Maandag
-
-## Dinsdag
-
-## Woensdag
 **SVG elementen**
 
 SVG's kunnen met Javascript worden veranderd.
@@ -24,3 +19,14 @@ Je kan er mee met CSS werken, denk aan dark mode. Je kan de SVG elementen een cl
 ## Vrijdag
 
 Imports and exports
+
+Maandag
+Webarchitectuur
+NPM & nodes
+Bundlers
+Boilerplates
+Node_modules are pieces of JavaScript written by other people, it's supposed to make the lives of programmers little easier. Node exists in the terminal, this is where you put the commands. In the terminal it is possible to quickly remove something (rm). The downside of this is that, when you use rm, you remove everything.
+
+Boilerplates
+
+Boilerplates are pieces of code that you can use to build.
