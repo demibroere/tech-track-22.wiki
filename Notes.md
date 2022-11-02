@@ -1,4 +1,4 @@
-# Maandag
+## Maandag
 
 SVG's kunnen met Javascript worden veranderd, waardoor het handig is om deze te gebruiken voor visualisaties. Je kan er mee met CSS werken, denk aan dark mode. Je kan de SVG elementen een class geven.
 
