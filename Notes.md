@@ -1,8 +1,6 @@
-**SVG elementen**
+# Maandag
 
-SVG's kunnen met Javascript worden veranderd.
-
-Codes (zonder spaties): < svg> < g>
+SVG's kunnen met Javascript worden veranderd, waardoor het handig is om deze te gebruiken voor visualisaties. Je kan er mee met CSS werken, denk aan dark mode. Je kan de SVG elementen een class geven.
 
 Circle < circle /> positie: cx (horizontaal, x-as), cy (diagonaal, y-as), r (radius)
 
@@ -14,7 +12,7 @@ SVG path builder: M = move, C = curve, L = Line. (mavo.io)
 
 xml moet altijd worden afgesloten, denk aan: />. Het is NIET vergevingsgezind.
 
-Je kan er mee met CSS werken, denk aan dark mode. Je kan de SVG elementen een class geven.
+
 
 ## Vrijdag
 
@@ -25,7 +23,7 @@ Webarchitectuur
 NPM & nodes
 Bundlers
 Boilerplates
-Node_modules are pieces of JavaScript written by other people, it's supposed to make the lives of programmers little easier. Node exists in the terminal, this is where you put the commands. In the terminal it is possible to quickly remove something (rm). The downside of this is that, when you use rm, you remove everything.
+Node_modules are pieces of JavaScript written by other people, it's supposed to make the lives of programmers a little easier. Node exists in the terminal, this is where you put the commands. In the terminal it is possible to quickly remove something (rm). The downside of this is that, when you use rm, you remove everything.
 
 Boilerplates
 
