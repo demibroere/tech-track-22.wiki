@@ -28,3 +28,11 @@ Node_modules are pieces of JavaScript written by other people, it's supposed to 
 Boilerplates
 
 Boilerplates are pieces of code that you can use to build.
+
+# Maandag 07/11/22 
+
+**D3 & SVG**
+<br>
+D3 is a javascript livvrar for manipulating documents bsed on data. It helps you bring data to life using HTML, SVG and CSS. D3 is fast supporting large atsets and dynamic behaviours for interaction and animation. 
+<br><br>
+app.flourish.studio 
