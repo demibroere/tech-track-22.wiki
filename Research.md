@@ -1,7 +1,16 @@
+# Gekozen concept
+**Trip through the universe**<br><br>
+Maken van het universum met de planeten erin. In deze 'kaart' komen de planeten te staan met gebruik van SVG's met meer details over de planeet als er over de planeet wordt gehovert of erop wordt geklikt.
+
+## Benodigdheden
+* Schetsen
+* SVG's van de planeten
+* Codes
+<br><br>
 ##  Weather API 
 
 Het eerste idee was om een API te gebruiken die het weer weergaf. Hoewel ik dit een interessante API vond om te gebruiken, vond ik het moeilijk om dit tot een concept te visualiseren. 
-
+<br><br>
 * https://openweathermap.org/api
 * https://www.visualcrossing.com/weather-api?ga_api10
 
