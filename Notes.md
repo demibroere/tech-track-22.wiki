@@ -1,4 +1,4 @@
-## Maandag
+## SVG's
 
 SVG's kunnen met Javascript worden veranderd, waardoor het handig is om deze te gebruiken voor visualisaties. Je kan er mee met CSS werken, denk aan dark mode. Je kan de SVG elementen een class geven.
 <br><br>
@@ -18,11 +18,8 @@ xml moet altijd worden afgesloten, denk aan: />. Het is NIET vergevingsgezind.
 
 
 
-## Vrijdag
+## Imports and exports
 
-Imports and exports
-<br><br>
-**Maandag**
 Webarchitectuur
 NPM & nodes
 Bundlers
@@ -33,10 +30,12 @@ Node_modules are pieces of JavaScript written by other people, it's supposed to 
 <br>
 Boilerplates are pieces of code that you can use to build.
 <br><br>
-# Maandag 07/11/22 
-<br><br>
-**D3 & SVG**
-<br>
+## D3 & SVG
 D3 is a javascript livvrar for manipulating documents bsed on data. It helps you bring data to life using HTML, SVG and CSS. D3 is fast supporting large atsets and dynamic behaviours for interaction and animation. 
-<br><br>
-app.flourish.studio 
+
+**Functions**<br>
+* A selection selects everything you want to select and gives you the opportunity to change the data(set). <br>
+* Joins means that you can merge the data in the table. <br>
+* Scale helps you scaling your data to visualize it better ( continuing on Wednesday ). <br>
+* The axes renders human-readable reference marks for scales. Graphs have two axes: the horizontal axis or the x-axis and the vertical axis or the y-axis. <br>
+* Ticks generate an array of nicely-rounded numbers inside an interval [start, stop]. The third argument indicates the approximate count of values needed. For example, to cover the extent [0, 10] with about 100 values, d3.ticks will return these ticks: start = 0. 
