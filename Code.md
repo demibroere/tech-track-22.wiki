@@ -4,16 +4,16 @@ Om een beter overzicht te krijgen van de data waarmee ik aan het werk ga, wilde 
 
 Eerst moeten we de data selecteren die we terug willen geven. 
 
-const allPlanets = data.bodies.map(i => { <br>
-    return { <br>
-        id: i.id, <br>
-        englishName: i.englishName, <br>
-        bodyType: i.bodyType, <br>
-        gravity: i.gravity <br>
-    } <br>
-}).filter (i => { <br>
-    return i.gravity <= 1; <br>
-  }) <br>
+> const allPlanets = data.bodies.map(i => { <br>
+>     return { <br>
+>         id: i.id, <br>
+>         englishName: i.englishName, <br>
+>         bodyType: i.bodyType, <br>
+>         gravity: i.gravity <br>
+>     } <br>
+> }).filter (i => { <br>
+>     return i.gravity <= 1; <br>
+>   }) <br>
 
 Vervolgens moet de functie worden aangeroepen om een tabel te genereren
 
@@ -31,8 +31,6 @@ function generateTable(t) {
 
      })
 
-
-     t.forEach(i => {
       let tr = document.createElement('tr');
       tBody.appendChild(tr);
 
@@ -42,7 +40,8 @@ function generateTable(t) {
               tr.appendChild(td) 
       }
     })
-}
 
-generateTable(allPlanets);
-
+# Alien
+# Clock
+# SVG's 
+## Hover
