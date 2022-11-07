@@ -41,6 +41,9 @@ function generateTable(t) {
       }
     })
 
+# Pop up
+It was important to me to get the data table within the project. However, it shouldn't be the center of attention, thus I created a popup that would show the used data when clicked. 
+
 # Alien
 # Clock
 # SVG's 
