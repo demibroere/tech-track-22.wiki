@@ -44,8 +44,25 @@ function generateTable(t) {
 # Pop up
 It was important to me to get the data table within the project. However, it shouldn't be the center of attention, thus I created a popup that would show the used data when clicked. 
 
+
+
 # Alien
 # Clock
 # SVG's 
 # Tooltip
-# Tracker
+# Cursor tracker
+
+Because I wanted to give a sense of traveling across the planets, I had found 
+
+The first line of code selects the tracker from the html and css.  
+
+`const tracker = document.querySelector(".tracker");`
+
+This line of code tells the tracker what to do, we add an eventlistener on mouseover. The clientX and clientY tells are mouseevents and makes it so the tracker follows your cursor when moving over the body. 
+
+> document.body.addEventListener("mousemove", e => { <br>
+>       tracker.style.left = `${e.clientX}px`; <br>
+>       tracker.style.top = `${e.clientY}px`; <br>
+>     })
+
+
