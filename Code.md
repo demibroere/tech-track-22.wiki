@@ -2,6 +2,10 @@
 
 To get a better overview of the data I'm working with, I wanted to generate the data in a table. Processing *all* data was also not of great importance, because not all data will be used. In the table I didn't want to show all of the data, because I want to go more indepth about the planets when the cursor moves over the planet. 
 
+
+***
+
+
 First, we need to select the data that we want to return within the table. I've selected a couple of interesting, but general bits from the API.  
 
 >  const allPlanets = data.bodies.map(i => { <br>
