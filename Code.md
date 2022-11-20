@@ -4,17 +4,17 @@ To get a better overview of the data I'm working with, I wanted to generate the 
 
 First, we need to select the data that we want to return within the table. I've selected a couple of interesting, but general bits from the API.  
 
-> const allPlanets = data.bodies.map(i => { <br>
->     return { <br>
-        id: i.id,
-        englishName: i.englishName,
-        bodyType: i.bodyType,
-        gravity: i.gravity,
-        radius: i.equaRadius,
->     } <br>
-> }).filter (i => { <br>
->     return i.gravity <= 1; <br>
->   }) <br>
+>  const allPlanets = data.bodies.map(i => { <br>
+>      return { <br>
+>          id: i.id, <br>
+>          englishName: i.englishName, <br>
+>          bodyType: i.bodyType, <br>
+>          gravity: i.gravity, <br>
+>          radius: i.equaRadius, <br>
+>       } <br>
+>  }).filter (i => { <br>
+>      return i.gravity <= 1; <br>
+>  }) <br>
 
 Then,  the function must be called to generate the table. To generate the table, we need to use queryselector to select the data from the html. 
 
