@@ -39,3 +39,9 @@ D3 is a javascript livvrar for manipulating documents bsed on data. It helps you
 * Scale helps you scaling your data to visualize it better ( continuing on Wednesday ). <br>
 * The axes renders human-readable reference marks for scales. Graphs have two axes: the horizontal axis or the x-axis and the vertical axis or the y-axis. <br>
 * Ticks generate an array of nicely-rounded numbers inside an interval [start, stop]. The third argument indicates the approximate count of values needed. For example, to cover the extent [0, 10] with about 100 values, d3.ticks will return these ticks: start = 0. 
+
+# Documentation, deployment and presentation. 
+
+Build creëert een pakketje voor ons, als je vite build runned, maakt het enkele nieuwe linkjes voor ons aan die je kan gebruiken. Het maakt het mogelijk om de code die je hebt te hosten. 
+
+**Vercel.com** Vercel is onze hosting service, je logt hierin met je Github account. 
